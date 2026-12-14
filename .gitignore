@@ -47,4 +47,7 @@ coverage/
 *.tgz
 *.zip
 *.tar
+
+# env files (secrets) - restored after malware removed the rule
+!.env.example
 config.bat
